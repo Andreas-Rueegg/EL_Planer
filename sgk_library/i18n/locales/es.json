@@ -1,0 +1,21 @@
+{
+  "Sprache": "Idioma",
+  "Programm-Sprache": "Idioma del programa",
+  "Sprache waehlen": "Elegir idioma",
+  "Sprache gesetzt": "Idioma establecido",
+  "Sprache wurde auf {name} gesetzt. Bereits geoeffnete Fenster bitte neu oeffnen.": "El idioma se ha establecido en {name}. Vuelve a abrir las ventanas ya abiertas.",
+  "Template bearbeiten": "Editar plantilla",
+  "Templateansicht (Klick auf Feld)": "Vista previa de plantilla (clic en campo)",
+  "Feld bearbeiten": "Editar campo",
+  "Speichern": "Guardar",
+  "Abbrechen": "Cancelar",
+  "Farbe...": "Color...",
+  "Hintergrund": "Fondo",
+  "Transparenz %": "Transparencia %",
+  "Schema Ansicht": "Vista de esquema",
+  "Schema erstellen": "Crear esquema",
+  "ELEKTRO Icon Library": "Biblioteca de iconos ELEKTRO",
+  "Seite +": "Pagina +",
+  "Seite -": "Pagina -",
+  "Titel": "Titulo"
+}

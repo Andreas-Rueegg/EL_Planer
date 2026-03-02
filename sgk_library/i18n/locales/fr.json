@@ -1,0 +1,21 @@
+{
+  "Sprache": "Langue",
+  "Programm-Sprache": "Langue du programme",
+  "Sprache waehlen": "Choisir la langue",
+  "Sprache gesetzt": "Langue definie",
+  "Sprache wurde auf {name} gesetzt. Bereits geoeffnete Fenster bitte neu oeffnen.": "La langue est definie sur {name}. Veuillez rouvrir les fenetres deja ouvertes.",
+  "Template bearbeiten": "Modifier le modele",
+  "Templateansicht (Klick auf Feld)": "Apercu du modele (cliquer un champ)",
+  "Feld bearbeiten": "Modifier le champ",
+  "Speichern": "Enregistrer",
+  "Abbrechen": "Annuler",
+  "Farbe...": "Couleur...",
+  "Hintergrund": "Arriere-plan",
+  "Transparenz %": "Transparence %",
+  "Schema Ansicht": "Vue schema",
+  "Schema erstellen": "Creer schema",
+  "ELEKTRO Icon Library": "Bibliotheque d'icones ELEKTRO",
+  "Seite +": "Page +",
+  "Seite -": "Page -",
+  "Titel": "Titre"
+}
